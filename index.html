@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trendify - Mode contemporaine</title>
+    <meta
+      name="description"
+      content="Prototype frontend Trendify pour une boutique de vetements en ligne."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#" class="logo">Trendify</a>
+      <button class="menu-toggle" aria-label="Ouvrir le menu">Menu</button>
+      <nav class="main-nav">
+        <a href="#nouveautes">Nouveautes</a>
+        <a href="#categories">Categories</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+      <button class="cart-btn" type="button">Panier <span id="cart-count">0</span></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <p class="tag">COLLECTION PRINTEMPS 2026</p>
+          <h1>Mode urbaine, coupes nettes, identite forte.</h1>
+          <p>
+            Une vitrine frontend pour presenter votre concept de boutique de vetements
+            moderne en francais.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#nouveautes">Voir la collection</a>
+            <a class="btn btn-secondary" href="#lookbook">Explorer le lookbook</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <p>NOUVEAU DROP</p>
+          <h2>-30%</h2>
+          <span>sur les essentiels cette semaine</span>
+        </div>
+      </section>
+
+      <section id="categories" class="categories">
+        <h2>Categories populaires</h2>
+        <div class="chips">
+          <button class="chip active" data-filter="all">Tout</button>
+          <button class="chip" data-filter="femme">Femme</button>
+          <button class="chip" data-filter="homme">Homme</button>
+          <button class="chip" data-filter="accessoires">Accessoires</button>
+        </div>
+      </section>
+
+      <section id="nouveautes" class="products">
+        <article class="product" data-category="femme">
+          <div class="product-media media-a"></div>
+          <h3>Jean Taille Haute Riviera</h3>
+          <p>Coupe droite flatteuse, denim souple pour le quotidien.</p>
+          <div class="product-bottom">
+            <strong>64 EUR</strong>
+            <button class="add-to-cart" type="button">Ajouter</button>
+          </div>
+        </article>
+        <article class="product" data-category="homme">
+          <div class="product-media media-b"></div>
+          <h3>Manteau Urbain Carbone</h3>
+          <p>Structure elegante et chaleur legere pour la mi-saison.</p>
+          <div class="product-bottom">
+            <strong>129 EUR</strong>
+            <button class="add-to-cart" type="button">Ajouter</button>
+          </div>
+        </article>
+        <article class="product" data-category="accessoires">
+          <div class="product-media media-c"></div>
+          <h3>Cravate Signature Nuit</h3>
+          <p>Finition satin mat pour une tenue pro ou ceremonie.</p>
+          <div class="product-bottom">
+            <strong>29 EUR</strong>
+            <button class="add-to-cart" type="button">Ajouter</button>
+          </div>
+        </article>
+        <article class="product" data-category="femme">
+          <div class="product-media media-d"></div>
+          <h3>Jupe Plissee Atelier</h3>
+          <p>Tombe fluide et taille ajustee, style chic decontracte.</p>
+          <div class="product-bottom">
+            <strong>58 EUR</strong>
+            <button class="add-to-cart" type="button">Ajouter</button>
+          </div>
+        </article>
+        <article class="product" data-category="accessoires">
+          <div class="product-media media-e"></div>
+          <h3>Sac Ferrari Rouge</h3>
+          <p>Piece statement, format compact et finition premium.</p>
+          <div class="product-bottom">
+            <strong>99 EUR</strong>
+            <button class="add-to-cart" type="button">Ajouter</button>
+          </div>
+        </article>
+      </section>
+
+      <section id="lookbook" class="lookbook">
+        <div class="lookbook-card">
+          <h2>Lookbook</h2>
+          <p>
+            Associez des pieces neutres avec une couleur forte pour une signature visuelle
+            immediate.
+          </p>
+        </div>
+        <div class="lookbook-grid">
+          <div class="tile t1"></div>
+          <div class="tile t2"></div>
+          <div class="tile t3"></div>
+        </div>
+      </section>
+
+      <section id="newsletter" class="newsletter">
+        <h2>Recevez les prochaines sorties</h2>
+        <p>Inscription demo pour votre presentation.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Votre email" required />
+          <button type="submit">Je m'inscris</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Trendify Prototype - Frontend GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
